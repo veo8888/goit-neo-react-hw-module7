@@ -1,0 +1,34 @@
+.searchBox {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  max-width: 300px;
+  margin: 20px auto;
+}
+
+.label {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  width: 100%;
+}
+
+.input {
+  width: 100%;
+  font-size: 20px;
+  padding: 8px;
+  margin-top: 5px;
+  border: 1px solid;
+  border-radius: 5px;
+}
+
+@media (max-width: 768px) {
+  .form,
+  .input,
+  .searchBox,
+  .searchBox .input {
+    width: 100%;
+    max-width: 100%;
+  }
+}

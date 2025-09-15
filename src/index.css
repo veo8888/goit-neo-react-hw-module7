@@ -1,0 +1,60 @@
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  --light-theme-text: rgb(36, 36, 36);
+  --light-theme-bg: rgb(255, 255, 255);
+
+  --dark-theme-text: rgb(255, 255, 255);
+  --dark-theme-bg: rgb(36, 36, 36);
+
+  --light-theme-header-text: rgb(36, 36, 36);
+  --light-theme-header-bg: rgb(255, 255, 255);
+  --light-theme-header-shadow: 0 4px 8px rgb(230, 230, 230);
+
+  --dark-theme-header-text: rgb(255, 255, 255);
+  --dark-theme-header-bg: rgb(36, 36, 36);
+  --dark-theme-header-shadow: 0 4px 8px rgb(50, 50, 50);
+
+  --transition-theme-header: background-color 0.5s, color 0.5s, box-shadow 0.5s;
+
+  color-scheme: dark light;
+  color: var(--dark-theme-text);
+  background-color: var(--dark-theme-bg);
+  transition: background-color 0.5s, color 0.5s;
+}
+
+@media (prefers-color-scheme: light) {
+  :root {
+    color: var(--light-theme-text);
+    background-color: var(--light-theme-bg);
+  }
+}
+
+body {
+  margin: 0;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p {
+  margin: 0;
+}
+
+ul,
+ol {
+  margin: 0;
+}
+
+img {
+  width: 200px;
+}
+
+html {
+  scroll-behavior: smooth;
+}

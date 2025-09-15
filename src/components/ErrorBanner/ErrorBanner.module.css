@@ -1,0 +1,9 @@
+.banner {
+  background-color: rgb(255, 224, 224);
+  color: rgb(163, 0, 0);
+  border: 1px solid rgb(255, 179, 179);
+  padding: 12px 16px;
+  margin: 12px 0;
+  border-radius: 8px;
+  font-size: 14px;
+}
